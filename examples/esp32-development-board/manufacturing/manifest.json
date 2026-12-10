@@ -1,0 +1,302 @@
+{
+  "created": "2026-12-07T05:41:03.687179+00:00",
+  "board": "examples/esp32-development-board/esp32.kicad_pcb",
+  "drc": {
+    "passed": false,
+    "counts": {
+      "DRC violations": 0,
+      "unconnected pads": 22,
+      "Footprint errors": 0
+    },
+    "violations": [
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 95.1600 mm): PTH pad 5 [/EN] of J1",
+          "@(65.0000 mm, 95.0000 mm): PTH pad 1 [/EN] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(71.2500 mm, 59.2900 mm): Pad 3 [/EN] of U1 on F.Cu",
+          "@(67.0000 mm, 73.0000 mm): Track [/EN] on F.Cu, length 2.5000 mm"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(63.0000 mm, 78.0000 mm): Track [/EN] on F.Cu, length 1.0500 mm",
+          "@(65.0000 mm, 95.0000 mm): PTH pad 1 [/EN] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(60.9500 mm, 68.0000 mm): Pad 2 [/GND] of C3 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(77.1000 mm, 63.0700 mm): Pad 39 [/GND] of U1 on F.Cu",
+          "@(71.2500 mm, 56.7500 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(74.2900 mm, 74.5100 mm): Pad 15 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(74.2900 mm, 74.5100 mm): Pad 15 [/GND] of U1 on F.Cu",
+          "@(77.1000 mm, 65.8700 mm): Pad 39 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.9000 mm, 63.0700 mm): Pad 39 [/GND] of U1 on F.Cu",
+          "@(88.7500 mm, 56.7500 mm): Pad 38 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 87.5400 mm): PTH pad 2 [/GND] of J1",
+          "@(65.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(55.0000 mm, 87.5400 mm): PTH pad 2 [/GND] of J1"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J3",
+          "@(96.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J2"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu",
+          "@(59.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C3 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0875 mm, 73.0000 mm): Pad 1 [/3V3] of R1 on F.Cu",
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu",
+          "@(71.2500 mm, 58.0200 mm): Pad 2 [/3V3] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 85.0000 mm): PTH pad 1 [/3V3] of J1",
+          "@(64.0875 mm, 73.0000 mm): Pad 1 [/3V3] of R1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(94.0875 mm, 75.0000 mm): Pad 1 [/3V3] of R2 on F.Cu",
+          "@(71.2500 mm, 58.0200 mm): Pad 2 [/3V3] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 90.0800 mm): PTH pad 3 [/UART_TX] of J1",
+          "@(88.7500 mm, 60.5600 mm): Pad 35 [/UART_TX] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 92.6200 mm): PTH pad 4 [/UART_RX] of J1",
+          "@(88.7500 mm, 61.8300 mm): Pad 34 [/UART_RX] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(95.9125 mm, 75.0000 mm): Pad 2 [/BOOT] of R2 on F.Cu",
+          "@(88.7500 mm, 73.2600 mm): Pad 25 [/BOOT] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(96.0000 mm, 95.0000 mm): PTH pad 1 [/BOOT] of J2",
+          "@(95.9125 mm, 75.0000 mm): Pad 2 [/BOOT] of R2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 97.7000 mm): PTH pad 6 [/BOOT] of J1",
+          "@(96.0000 mm, 95.0000 mm): PTH pad 1 [/BOOT] of J2"
+        ]
+      }
+    ],
+    "by_type": {
+      "unconnected_items": 22
+    },
+    "backend": "pcbnew",
+    "report": "examples/esp32-development-board/manufacturing/drc.txt",
+    "returncode": 0
+  },
+  "erc": {
+    "passed": false,
+    "available": false,
+    "reason": "Installed KiCad has no CLI ERC. Use the schematic editor ERC dialog and inspect/export its actual report. Structural checks are not ERC."
+  },
+  "engineering_release_verified": false,
+  "status": "engineering demonstration; fabrication review required",
+  "files": [
+    {
+      "path": "bom.csv",
+      "bytes": 561,
+      "sha256": "0b377d9579eb32488a45effcfaf6a9b3748ecd00b6efad0921be08a12f5eeeef"
+    },
+    {
+      "path": "board.pdf",
+      "bytes": 20477,
+      "sha256": "dc90ac81f50252fa0b91902be975fac2696af4bcc4f47cdc4db54ec68f474dca"
+    },
+    {
+      "path": "schematic.pdf",
+      "bytes": 82981,
+      "sha256": "6ae87e15e16c546e7e93e22b5f1ecb040b5c23dc4c67bf04aab92c608609aa41"
+    },
+    {
+      "path": "positions.csv",
+      "bytes": 766,
+      "sha256": "946507297d913cb41271717ef6f51532c805aca96cee52d6f8735e852cf27e2d"
+    },
+    {
+      "path": "drc.txt",
+      "bytes": 4853,
+      "sha256": "d41f172b4f3e912b594189e1f031cca608769643f44fcb517d74fa6723704e96"
+    },
+    {
+      "path": "bom.net.xml",
+      "bytes": 23109,
+      "sha256": "4bc39440d13e2006f45e93709837066cab633c8330003f7063b8caf3e22fdd20"
+    },
+    {
+      "path": "drill/esp32.drl",
+      "bytes": 481,
+      "sha256": "23f1ab3269786419ac5617b58c4f7548b4ec0ac336d262380c5a08f8c594e4ad"
+    },
+    {
+      "path": "gerbers/esp32-job.gbrjob",
+      "bytes": 2244,
+      "sha256": "4a2d8c313b86c6dd3ecb513919677a61dec86c29475caad3d1048d299cc938e0"
+    },
+    {
+      "path": "gerbers/esp32-Edge_Cuts.gm1",
+      "bytes": 706,
+      "sha256": "39aded0c92bbfc27cec58dd6c7b9e77b5435cbae1a1e143d21e9ec6238b8d9b7"
+    },
+    {
+      "path": "gerbers/esp32-B_Mask.gbs",
+      "bytes": 858,
+      "sha256": "21551cabb211afb3fae079c83805e804bb65f10cbe6f459cd97098edd8d3e680"
+    },
+    {
+      "path": "gerbers/esp32-F_Silkscreen.gto",
+      "bytes": 10389,
+      "sha256": "470f7aeb797954b7d23912f823745ba2f1594f43ce98373e41beb6ea47b74bdf"
+    },
+    {
+      "path": "gerbers/esp32-B_Cu.gbl",
+      "bytes": 1168,
+      "sha256": "58393c8da65fc2afdc2cdad686d2017253bf8844d3174bf881a698fe6c9fd337"
+    },
+    {
+      "path": "gerbers/esp32-B_Silkscreen.gbo",
+      "bytes": 477,
+      "sha256": "088ea7ec3a130190b956b8926821473c2fb37d46667fb2c768a5241be513d230"
+    },
+    {
+      "path": "gerbers/esp32-F_Mask.gts",
+      "bytes": 3015,
+      "sha256": "20567cd59eac004a78cdca83af94f974f0ac78e29c5cfac1d24ff14b3bd7a9f7"
+    },
+    {
+      "path": "gerbers/esp32-F_Cu.gtl",
+      "bytes": 6033,
+      "sha256": "af6cc92d2103d134cbcc893a0e58a84de942740b4d869a73e5c742439b3cd05a"
+    }
+  ]
+}

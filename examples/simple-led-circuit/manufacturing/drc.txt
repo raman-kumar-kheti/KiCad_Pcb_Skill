@@ -1,0 +1,19 @@
+** Drc report for examples/simple-led-circuit/led.kicad_pcb **
+** Created on 2026-12-07 11:01:16 **
+
+** Found 3 DRC violations **
+[lib_footprint_issues]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' not found in library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(55.0000 mm, 55.0000 mm): Footprint J1
+[lib_footprint_issues]: Footprint 'LED_0805_2012Metric' not found in library 'LED_SMD'.
+    Local override; Severity: warning
+    @(75.0000 mm, 55.0000 mm): Footprint D1
+[lib_footprint_issues]: Footprint 'R_0805_2012Metric' not found in library 'Resistor_SMD'.
+    Local override; Severity: warning
+    @(65.0000 mm, 55.0000 mm): Footprint R1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

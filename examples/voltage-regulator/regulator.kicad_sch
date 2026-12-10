@@ -1,0 +1,695 @@
+(kicad_sch
+  (version 20230121)
+  (generator kicad_engineering)
+  (uuid "ae8643c3-c597-42a2-b7f8-a1b96bf3ce11")
+  (paper "A4")
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Regulator_Linear:LM1117MP-3.3"
+      (in_bom yes)
+      (on_board yes)
+      (symbol "LM1117MP-3.3_0_1"
+        (rectangle
+          (start -5.08 -5.08)
+          (end 5.08 1.905)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "LM1117MP-3.3_1_1"
+        (pin power_in line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "VO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "VI"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (property "Reference" "U"
+        (at -3.81 3.175 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LM1117MP-3.3"
+        (at 0 3.175 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "linear regulator ldo fixed positive"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "SOT?223*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide)))
+    (symbol "Device:C_Polarized"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C_Polarized"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Polarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "CP_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_Polarized_0_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "C_Polarized_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (sheet_instances
+    (path "/"
+      (page "1")))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 59.69 69.85 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bcac0495-7ee6-46c3-8e2b-a26e804e1294")
+    (property "Reference" "J1"
+      (at 63 67.0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "5V INPUT"
+      (at 63 69.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      (at 63 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 63 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "connector"
+      (at 63 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 63 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 63 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "36e626f6-c73a-4972-9a92-a729642e4549"))
+    (pin "2"
+      (uuid "6677606f-b966-4800-833d-60d8d76afbc8"))
+    (instances
+      (project "regulator"
+        (path "/ae8643c3-c597-42a2-b7f8-a1b96bf3ce11"
+          (reference "J1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Regulator_Linear:LM1117MP-3.3")
+    (at 100.33 69.85 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cc8b8293-956e-4e49-9599-af6ab344517c")
+    (property "Reference" "U1"
+      (at 103 67.0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "LM1117MP-3.3"
+      (at 103 69.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+      (at 103 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
+      (at 103 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "linear regulator ldo fixed positive"
+      (at 103 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"
+      (at 103 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "SOT?223*"
+      (at 103 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fd3323a3-93c0-49ad-9e8d-d6dae7b17204"))
+    (pin "2"
+      (uuid "8eddabe5-6614-4198-88b9-ea0965d47b4a"))
+    (pin "3"
+      (uuid "a5acd127-add8-481b-86ca-1a689ab298c2"))
+    (instances
+      (project "regulator"
+        (path "/ae8643c3-c597-42a2-b7f8-a1b96bf3ce11"
+          (reference "U1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 80.01 100.33 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3bed4a3b-6e15-456f-9629-e3da29e00eb7")
+    (property "Reference" "C1"
+      (at 83 97.0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10u input"
+      (at 83 99.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:CP_Elec_5x5.8"
+      (at 83 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 83 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "cap capacitor"
+      (at 83 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Polarized capacitor"
+      (at 83 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "CP_*"
+      (at 83 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7a46a32c-87fb-4066-92c8-e307364bfb20"))
+    (pin "2"
+      (uuid "1892b0a9-2107-4870-b34f-0676380261c9"))
+    (instances
+      (project "regulator"
+        (path "/ae8643c3-c597-42a2-b7f8-a1b96bf3ce11"
+          (reference "C1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 119.38 100.33 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b63a35b6-00a7-4140-8f51-79fbeacfa207")
+    (property "Reference" "C2"
+      (at 123 97.0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10u tantalum; ESR 0.3-22 ohm"
+      (at 123 99.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+      (at 123 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 123 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "cap capacitor"
+      (at 123 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Polarized capacitor"
+      (at 123 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "CP_*"
+      (at 123 100 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "67503657-f717-4eb4-a32b-e29d81442090"))
+    (pin "2"
+      (uuid "7166c653-21f2-47b1-90de-be241393e1a4"))
+    (instances
+      (project "regulator"
+        (path "/ae8643c3-c597-42a2-b7f8-a1b96bf3ce11"
+          (reference "C2")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 149.86 69.85 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bef94389-6669-49e0-8cc4-f2ab93475897")
+    (property "Reference" "J2"
+      (at 153 67.0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "3V3 OUTPUT"
+      (at 153 69.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      (at 153 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 153 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "connector"
+      (at 153 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 153 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 153 70 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "270eafb1-0bb7-465b-ae76-6216bcf0f5b5"))
+    (pin "2"
+      (uuid "ed327ea8-e3b0-4c20-b973-33266ecf1f9d"))
+    (instances
+      (project "regulator"
+        (path "/ae8643c3-c597-42a2-b7f8-a1b96bf3ce11"
+          (reference "J2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 69.85)
+      (xy 49.53 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "99bc31c9-c62a-403d-9dd8-8ebd5979f873"))
+  (label "VIN"
+    (at 49.53 69.85 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "836bf57f-f877-4fed-87ad-a14e166daf68"))
+  (wire
+    (pts
+      (xy 54.61 72.39)
+      (xy 49.53 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "700b4599-604f-4223-b0dd-8c771b081c25"))
+  (label "GND"
+    (at 49.53 72.39 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "916fb57a-5461-4db9-bdfd-61e7d3c83d58"))
+  (wire
+    (pts
+      (xy 100.33 77.47)
+      (xy 95.25 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a3f05ff7-a784-42de-84d2-87765a0ebdb8"))
+  (label "GND"
+    (at 95.25 77.47 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "f29626be-7d4a-45a7-8508-85317fff8330"))
+  (wire
+    (pts
+      (xy 107.95 69.85)
+      (xy 102.87 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "62f9215d-7278-4236-908e-7316fd8ac32e"))
+  (label "VOUT"
+    (at 102.87 69.85 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "1a25894a-7841-469a-8238-785e065c74f2"))
+  (wire
+    (pts
+      (xy 92.71 69.85)
+      (xy 87.63 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6008137f-6ccd-4acc-83b2-b37aabf04bed"))
+  (label "VIN"
+    (at 87.63 69.85 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "5835ae31-c58b-4ec0-b0c4-ea3d27d5d836"))
+  (wire
+    (pts
+      (xy 80.01 96.52)
+      (xy 74.93 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cde69302-e11b-48ab-985a-b2b2998b2b7a"))
+  (label "VIN"
+    (at 74.93 96.52 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "ff8f8a2b-9ba8-48c0-92da-2d5af70d8805"))
+  (wire
+    (pts
+      (xy 80.01 104.14)
+      (xy 74.93 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5b3982d4-deaf-431d-bb04-630287221851"))
+  (label "GND"
+    (at 74.93 104.14 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "b4aa9083-a8f9-4e43-959b-40a160b14506"))
+  (wire
+    (pts
+      (xy 119.38 96.52)
+      (xy 114.3 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c095748f-847c-40c4-ba2e-4fd5fe25606f"))
+  (label "VOUT"
+    (at 114.3 96.52 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "df62fd98-2452-4c15-973c-7ff6278fd110"))
+  (wire
+    (pts
+      (xy 119.38 104.14)
+      (xy 114.3 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8e26a877-cb4e-4d4a-a4cb-1cd574baa8df"))
+  (label "GND"
+    (at 114.3 104.14 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "96649269-1648-4254-974d-37ad7ac540ed"))
+  (wire
+    (pts
+      (xy 144.78 69.85)
+      (xy 139.7 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "500b12c2-ef68-4fe3-b283-1c58d8c29f6e"))
+  (label "VOUT"
+    (at 139.7 69.85 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "f381c51c-abae-49e8-a191-e3f76b7acf30"))
+  (wire
+    (pts
+      (xy 144.78 72.39)
+      (xy 139.7 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "397bf2b4-344b-42e1-8a7c-85419dba3676"))
+  (label "GND"
+    (at 139.7 72.39 0)
+    (effects
+      (font
+        (size 1.27 1.27)))
+    (uuid "742c6106-c969-47ba-a437-3dddbc75fa9f")))

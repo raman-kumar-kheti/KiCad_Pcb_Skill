@@ -1,0 +1,3 @@
+# Core uses the Python standard library and distribution-provided pcbnew.
+# Optional, inspected IPC adapter: pip install 'kicad-python==0.3.0'
+# Optional cropped screenshots: Pillow>=9

@@ -1,0 +1,10 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","1u EN delay","C_0805_2012Metric",65.000000,-78.000000,0.000000,top
+"C2","100n decoupling","C_0805_2012Metric",65.000000,-68.000000,0.000000,top
+"C3","10u bulk","C_0805_2012Metric",60.000000,-68.000000,0.000000,top
+"J1","3V3 UART PROGRAMMER","PinHeader_1x06_P2.54mm_Vertical",55.000000,-85.000000,0.000000,top
+"J2","BOOT jumper","PinHeader_1x02_P2.54mm_Vertical",96.000000,-95.000000,0.000000,top
+"J3","RESET jumper","PinHeader_1x02_P2.54mm_Vertical",65.000000,-95.000000,0.000000,top
+"R1","10k EN pullup","R_0805_2012Metric",65.000000,-73.000000,0.000000,top
+"R2","10k BOOT pullup","R_0805_2012Metric",95.000000,-75.000000,0.000000,top
+"U1","ESP32-WROOM-32E","ESP32-WROOM-32E_NoThermalVias",80.000000,-65.000000,0.000000,top

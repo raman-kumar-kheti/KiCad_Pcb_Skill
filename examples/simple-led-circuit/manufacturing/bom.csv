@@ -1,0 +1,4 @@
+reference,value,footprint
+D1,LED,LED_SMD:LED_0805_2012Metric
+J1,5V INPUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R1,1k,Resistor_SMD:R_0805_2012Metric

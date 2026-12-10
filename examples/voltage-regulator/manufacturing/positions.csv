@@ -1,0 +1,6 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","10u input","CP_Elec_5x5.8",60.000000,-68.000000,0.000000,top
+"C2","10u tantalum; ESR 0.3-22 ohm","CP_EIA-3216-18_Kemet-A",78.000000,-68.000000,0.000000,top
+"J1","5V INPUT","PinHeader_1x02_P2.54mm_Vertical",55.000000,-60.000000,0.000000,top
+"J2","3V3 OUTPUT","PinHeader_1x02_P2.54mm_Vertical",85.000000,-60.000000,0.000000,top
+"U1","LM1117MP-3.3","SOT-223-3_TabPin2",70.000000,-60.000000,0.000000,top

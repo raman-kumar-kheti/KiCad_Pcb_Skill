@@ -1,0 +1,46 @@
+** Drc report for examples/voltage-regulator/regulator.kicad_pcb **
+** Created on 2026-12-07 11:05:05 **
+
+** Found 0 DRC violations **
+
+** Found 9 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(55.0000 mm, 60.0000 mm): PTH pad 1 [/VIN] of J1
+    @(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu
+    @(66.8500 mm, 62.3000 mm): Pad 3 [/VIN] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(85.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J2
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(55.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J1
+    @(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu
+    @(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu
+    @(66.8500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu
+    @(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; Severity: error
+    @(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu
+    @(85.0000 mm, 60.0000 mm): PTH pad 1 [/VOUT] of J2
+
+** Found 0 Footprint errors **
+
+** End of Report **

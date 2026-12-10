@@ -1,0 +1,6 @@
+reference,value,footprint
+C1,10u input,Capacitor_SMD:CP_Elec_5x5.8
+C2,10u tantalum; ESR 0.3-22 ohm,Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A
+J1,5V INPUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J2,3V3 OUTPUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+U1,LM1117MP-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2

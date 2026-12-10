@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"D1","LED","LED_0805_2012Metric",75.000000,-55.000000,0.000000,top
+"J1","5V INPUT","PinHeader_1x02_P2.54mm_Vertical",55.000000,-55.000000,0.000000,top
+"R1","1k","R_0805_2012Metric",65.000000,-55.000000,0.000000,top

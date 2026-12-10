@@ -1,0 +1,23 @@
+{
+  "example": "LED",
+  "parity": {
+    "passed": true,
+    "mismatches": [],
+    "unexpected_connections": []
+  },
+  "drc": {
+    "passed": true,
+    "counts": {
+      "DRC violations": 0,
+      "unconnected pads": 0,
+      "Footprint errors": 0
+    },
+    "violations": [],
+    "by_type": {},
+    "backend": "pcbnew",
+    "report": "examples/simple-led-circuit/manufacturing/drc.txt",
+    "returncode": 0
+  },
+  "unconnected": 0,
+  "manufacturing": "examples/simple-led-circuit/manufacturing/manifest.json"
+}

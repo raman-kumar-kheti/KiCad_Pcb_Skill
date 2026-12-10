@@ -1,0 +1,185 @@
+{
+  "created": "2026-12-07T05:35:08.000175+00:00",
+  "board": "examples/voltage-regulator/regulator.kicad_pcb",
+  "drc": {
+    "passed": false,
+    "counts": {
+      "DRC violations": 0,
+      "unconnected pads": 9,
+      "Footprint errors": 0
+    },
+    "violations": [
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 60.0000 mm): PTH pad 1 [/VIN] of J1",
+          "@(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu",
+          "@(66.8500 mm, 62.3000 mm): Pad 3 [/VIN] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(85.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J2"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J1",
+          "@(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu",
+          "@(66.8500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu",
+          "@(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu",
+          "@(85.0000 mm, 60.0000 mm): PTH pad 1 [/VOUT] of J2"
+        ]
+      }
+    ],
+    "by_type": {
+      "unconnected_items": 9
+    },
+    "backend": "pcbnew",
+    "report": "examples/voltage-regulator/manufacturing/drc.txt",
+    "returncode": 0
+  },
+  "erc": {
+    "passed": false,
+    "available": false,
+    "reason": "Installed KiCad has no CLI ERC. Use the schematic editor ERC dialog and inspect/export its actual report. Structural checks are not ERC."
+  },
+  "engineering_release_verified": false,
+  "status": "engineering demonstration; fabrication review required",
+  "files": [
+    {
+      "path": "bom.csv",
+      "bytes": 348,
+      "sha256": "e47155e790928805eb9415acb82751dde0d5d1f4b5fe52404706aba26700a2e4"
+    },
+    {
+      "path": "board.pdf",
+      "bytes": 10984,
+      "sha256": "fb4810273212c2d8fb0f0d58aa88f9e428adeb66c2f4c12b404422c03c161dbd"
+    },
+    {
+      "path": "schematic.pdf",
+      "bytes": 37472,
+      "sha256": "25d643e1e5ce954d0bc253b9d0493fbce15eca2863c5209b51db65a0ba114691"
+    },
+    {
+      "path": "positions.csv",
+      "bytes": 441,
+      "sha256": "4346b18c86e7e329591bd82a4632680a7ff6ce0fbb6faa389301c309fbeafe3e"
+    },
+    {
+      "path": "drc.txt",
+      "bytes": 2169,
+      "sha256": "e1a70dd91e1e1fc12544bb7efb33fa6dba0d553fd206f3c3a071fab4f94c9677"
+    },
+    {
+      "path": "bom.net.xml",
+      "bytes": 9782,
+      "sha256": "7fc10eccca47fb3c380687605f4b64b1a6c90a1ec15e5acbdeaab731deb944fb"
+    },
+    {
+      "path": "drill/regulator.drl",
+      "bytes": 405,
+      "sha256": "fa0872056705069d84fc8bacb848eafa298a2444cb1d2b3bc97e44dc86117cbe"
+    },
+    {
+      "path": "gerbers/regulator-F_Cu.gtl",
+      "bytes": 2385,
+      "sha256": "b6d3f0daf4c9f9c809e0460a9fd992e817fdc8f01637e3e5d5f4e8331d167967"
+    },
+    {
+      "path": "gerbers/regulator-Edge_Cuts.gm1",
+      "bytes": 702,
+      "sha256": "c9375349c23bfee4aafbeede989e70f2fb12a55e8642ab95218cbc53dae175ea"
+    },
+    {
+      "path": "gerbers/regulator-B_Cu.gbl",
+      "bytes": 849,
+      "sha256": "dd6ffc13989eeb5f457ad51ad760396cc53d74c0bb9f0efb85032de02c6a53a0"
+    },
+    {
+      "path": "gerbers/regulator-F_Silkscreen.gto",
+      "bytes": 6221,
+      "sha256": "5393261ca96f149ac691f06b831280593d51b9d54e7801f42abad372b8419e49"
+    },
+    {
+      "path": "gerbers/regulator-job.gbrjob",
+      "bytes": 2248,
+      "sha256": "5708ab9750d63df1d4620fe12c909c46e3f97476416ecfea20e3274480602bc7"
+    },
+    {
+      "path": "gerbers/regulator-F_Mask.gts",
+      "bytes": 1924,
+      "sha256": "c62d7872866205329297ab4521d7fc57f55c6415d2aa61d2f8c2a6318f333938"
+    },
+    {
+      "path": "gerbers/regulator-B_Mask.gbs",
+      "bytes": 691,
+      "sha256": "b8f8e6e19fdf115975cd14fd3e8f3e23242b7b0e8bb9ae5b43d06bb1022a9a8c"
+    },
+    {
+      "path": "gerbers/regulator-B_Silkscreen.gbo",
+      "bytes": 481,
+      "sha256": "06f85d95549d1730cd04fbcaf250a6c450bb90a400a578817ee0fb2542f5ada4"
+    }
+  ]
+}

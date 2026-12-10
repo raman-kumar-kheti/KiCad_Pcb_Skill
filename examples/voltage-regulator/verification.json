@@ -1,0 +1,106 @@
+{
+  "example": "regulator",
+  "status": "placed, unrouted engineering demonstration",
+  "parity": {
+    "passed": true,
+    "mismatches": [],
+    "unexpected_connections": []
+  },
+  "drc": {
+    "passed": false,
+    "counts": {
+      "DRC violations": 0,
+      "unconnected pads": 9,
+      "Footprint errors": 0
+    },
+    "violations": [
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 60.0000 mm): PTH pad 1 [/VIN] of J1",
+          "@(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(57.8000 mm, 68.0000 mm): Pad 1 [/VIN] of C1 on F.Cu",
+          "@(66.8500 mm, 62.3000 mm): Pad 3 [/VIN] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(85.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J2"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 62.5400 mm): PTH pad 2 [/GND] of J1",
+          "@(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(62.2000 mm, 68.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.3500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(66.8500 mm, 57.7000 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu",
+          "@(66.8500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(73.1500 mm, 60.0000 mm): Pad 2 [/VOUT] of U1 on F.Cu",
+          "@(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(76.6500 mm, 68.0000 mm): Pad 1 [/VOUT] of C2 on F.Cu",
+          "@(85.0000 mm, 60.0000 mm): PTH pad 1 [/VOUT] of J2"
+        ]
+      }
+    ],
+    "by_type": {
+      "unconnected_items": 9
+    },
+    "backend": "pcbnew",
+    "report": "examples/voltage-regulator/manufacturing/drc.txt",
+    "returncode": 0
+  }
+}

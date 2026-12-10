@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kicad-engineering-skill"
+version = "0.1.0"
+description = "Local, version-aware KiCad engineering tools for existing AI agents"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+ipc = ["kicad-python==0.3.0"]
+visual = ["Pillow>=9"]
+
+[project.scripts]
+kicadctl = "kicad_engineering.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["scripts"]

@@ -1,0 +1,14 @@
+(version 1)
+(rule "Standard 2-Layer Clearance"
+  (constraint clearance (min 0.15mm))
+  (constraint track_width (min 0.20mm))
+  (constraint via_diameter (min 0.60mm))
+  (constraint via_drill (min 0.30mm))
+)
+(rule "Board Edge Clearance"
+  (constraint edge_clearance (min 0.30mm))
+)
+(rule "Power Net Width"
+  (condition "A.NetClass == 'Power'")
+  (constraint track_width (min 0.35mm))
+)

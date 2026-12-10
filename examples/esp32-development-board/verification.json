@@ -1,0 +1,230 @@
+{
+  "example": "ESP32",
+  "status": "partially routed engineering demonstration; NOT production certified",
+  "parity": {
+    "passed": true,
+    "mismatches": [],
+    "unexpected_connections": []
+  },
+  "drc": {
+    "passed": false,
+    "counts": {
+      "DRC violations": 0,
+      "unconnected pads": 22,
+      "Footprint errors": 0
+    },
+    "violations": [
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 95.1600 mm): PTH pad 5 [/EN] of J1",
+          "@(65.0000 mm, 95.0000 mm): PTH pad 1 [/EN] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(71.2500 mm, 59.2900 mm): Pad 3 [/EN] of U1 on F.Cu",
+          "@(67.0000 mm, 73.0000 mm): Track [/EN] on F.Cu, length 2.5000 mm"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(63.0000 mm, 78.0000 mm): Track [/EN] on F.Cu, length 1.0500 mm",
+          "@(65.0000 mm, 95.0000 mm): PTH pad 1 [/EN] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(60.9500 mm, 68.0000 mm): Pad 2 [/GND] of C3 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(77.1000 mm, 63.0700 mm): Pad 39 [/GND] of U1 on F.Cu",
+          "@(71.2500 mm, 56.7500 mm): Pad 1 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(74.2900 mm, 74.5100 mm): Pad 15 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(74.2900 mm, 74.5100 mm): Pad 15 [/GND] of U1 on F.Cu",
+          "@(77.1000 mm, 65.8700 mm): Pad 39 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 68.0000 mm): Pad 2 [/GND] of C2 on F.Cu",
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(79.9000 mm, 63.0700 mm): Pad 39 [/GND] of U1 on F.Cu",
+          "@(88.7500 mm, 56.7500 mm): Pad 38 [/GND] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 87.5400 mm): PTH pad 2 [/GND] of J1",
+          "@(65.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J3"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.9500 mm, 78.0000 mm): Pad 2 [/GND] of C1 on F.Cu",
+          "@(55.0000 mm, 87.5400 mm): PTH pad 2 [/GND] of J1"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(65.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J3",
+          "@(96.0000 mm, 97.5400 mm): PTH pad 2 [/GND] of J2"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu",
+          "@(59.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C3 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0875 mm, 73.0000 mm): Pad 1 [/3V3] of R1 on F.Cu",
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(64.0500 mm, 68.0000 mm): Pad 1 [/3V3] of C2 on F.Cu",
+          "@(71.2500 mm, 58.0200 mm): Pad 2 [/3V3] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 85.0000 mm): PTH pad 1 [/3V3] of J1",
+          "@(64.0875 mm, 73.0000 mm): Pad 1 [/3V3] of R1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(94.0875 mm, 75.0000 mm): Pad 1 [/3V3] of R2 on F.Cu",
+          "@(71.2500 mm, 58.0200 mm): Pad 2 [/3V3] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 90.0800 mm): PTH pad 3 [/UART_TX] of J1",
+          "@(88.7500 mm, 60.5600 mm): Pad 35 [/UART_TX] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 92.6200 mm): PTH pad 4 [/UART_RX] of J1",
+          "@(88.7500 mm, 61.8300 mm): Pad 34 [/UART_RX] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(95.9125 mm, 75.0000 mm): Pad 2 [/BOOT] of R2 on F.Cu",
+          "@(88.7500 mm, 73.2600 mm): Pad 25 [/BOOT] of U1 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(96.0000 mm, 95.0000 mm): PTH pad 1 [/BOOT] of J2",
+          "@(95.9125 mm, 75.0000 mm): Pad 2 [/BOOT] of R2 on F.Cu"
+        ]
+      },
+      {
+        "type": "unconnected_items",
+        "description": "Missing connection between items",
+        "severity": "error",
+        "items": [
+          "@(55.0000 mm, 97.7000 mm): PTH pad 6 [/BOOT] of J1",
+          "@(96.0000 mm, 95.0000 mm): PTH pad 1 [/BOOT] of J2"
+        ]
+      }
+    ],
+    "by_type": {
+      "unconnected_items": 22
+    },
+    "backend": "pcbnew",
+    "report": "examples/esp32-development-board/manufacturing/drc.txt",
+    "returncode": 0
+  },
+  "unconnected": 22,
+  "supply": "external regulated 3.3 V, >=500 mA; UART 3.3 V logic",
+  "sources": [
+    "https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/schematic-checklist.html",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/pcb-layout-design.html"
+  ]
+}

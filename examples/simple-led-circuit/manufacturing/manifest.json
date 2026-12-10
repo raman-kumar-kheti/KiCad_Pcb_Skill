@@ -1,0 +1,128 @@
+{
+  "created": "2026-12-07T05:31:18.267986+00:00",
+  "board": "examples/simple-led-circuit/led.kicad_pcb",
+  "drc": {
+    "passed": false,
+    "counts": {
+      "DRC violations": 3,
+      "unconnected pads": 0,
+      "Footprint errors": 0
+    },
+    "violations": [
+      {
+        "type": "lib_footprint_issues",
+        "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' not found in library 'Connector_PinHeader_2.54mm'.",
+        "severity": "warning",
+        "items": [
+          "@(55.0000 mm, 55.0000 mm): Footprint J1"
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "description": "Footprint 'LED_0805_2012Metric' not found in library 'LED_SMD'.",
+        "severity": "warning",
+        "items": [
+          "@(75.0000 mm, 55.0000 mm): Footprint D1"
+        ]
+      },
+      {
+        "type": "lib_footprint_issues",
+        "description": "Footprint 'R_0805_2012Metric' not found in library 'Resistor_SMD'.",
+        "severity": "warning",
+        "items": [
+          "@(65.0000 mm, 55.0000 mm): Footprint R1"
+        ]
+      }
+    ],
+    "by_type": {
+      "lib_footprint_issues": 3
+    },
+    "backend": "pcbnew",
+    "report": "examples/simple-led-circuit/manufacturing/drc.txt",
+    "returncode": 0
+  },
+  "erc": {
+    "passed": false,
+    "available": false,
+    "reason": "Installed KiCad has no CLI ERC. Use the schematic editor ERC dialog and inspect/export its actual report. Structural checks are not ERC."
+  },
+  "engineering_release_verified": false,
+  "status": "engineering demonstration; fabrication review required",
+  "files": [
+    {
+      "path": "bom.csv",
+      "bytes": 173,
+      "sha256": "09c95f24087b259a0167ec75f2fc928d4c378bf0d122ac6bb789e56261b2316b"
+    },
+    {
+      "path": "board.pdf",
+      "bytes": 7881,
+      "sha256": "af238d723e0f3fd0bd513ed4d5ce9a3df9b72e71d1abbf000d46929c22472761"
+    },
+    {
+      "path": "schematic.pdf",
+      "bytes": 27977,
+      "sha256": "3d32a13c58049e064002d5fa1cb449f7df660c301b89e9d94a6da36a191499d6"
+    },
+    {
+      "path": "positions.csv",
+      "bytes": 250,
+      "sha256": "73ab53bb4e9db95bbe045b30d0b1a72cb8b598c5e590c3c902e9274c58023f0a"
+    },
+    {
+      "path": "drc.txt",
+      "bytes": 864,
+      "sha256": "1fd58a65715d26a9d48277529ade90a3865348b414097685b91140aa79e44387"
+    },
+    {
+      "path": "bom.net.xml",
+      "bytes": 6397,
+      "sha256": "920cd31a968e0cebcdb7a863d0269ff3d0231d68966419d719165bd960a33c22"
+    },
+    {
+      "path": "drill/led.drl",
+      "bytes": 380,
+      "sha256": "7999aea75e61e5772a110b7021689e5efc9f68372e89c0789c2d9c0763e11bb0"
+    },
+    {
+      "path": "gerbers/led-F_Silkscreen.gto",
+      "bytes": 3154,
+      "sha256": "90fbafbbb57a38779889a8c754006add24551706251d5e25c221545e7a8911bd"
+    },
+    {
+      "path": "gerbers/led-B_Silkscreen.gbo",
+      "bytes": 475,
+      "sha256": "fd5708c246ca6594389ffab0661a4e130fcb497eb42a982b279d373ace19a797"
+    },
+    {
+      "path": "gerbers/led-F_Cu.gtl",
+      "bytes": 2433,
+      "sha256": "0bc6488f821cb2ea5e19bb4f47f4060e0c03a36571a93f6c4746617b69a001ce"
+    },
+    {
+      "path": "gerbers/led-job.gbrjob",
+      "bytes": 2227,
+      "sha256": "e027b46f5ff874e2e8e5da29ebeaddae6c8a6c77df9013ce16bfa17b0e488ca0"
+    },
+    {
+      "path": "gerbers/led-F_Mask.gts",
+      "bytes": 1505,
+      "sha256": "7fa7756566673196cd00093d80a3968a72a8fedff0b10cf7c2abd2d58345fa69"
+    },
+    {
+      "path": "gerbers/led-B_Cu.gbl",
+      "bytes": 726,
+      "sha256": "160f2844c9ba6a3a81af234b648380e4392f51361bc9394eaede56a3e5d4bc78"
+    },
+    {
+      "path": "gerbers/led-B_Mask.gbs",
+      "bytes": 610,
+      "sha256": "028b6973ed4fb97a21087d9f50229542ca00bf3b09bd9b7dd0d0a2cf2878a748"
+    },
+    {
+      "path": "gerbers/led-Edge_Cuts.gm1",
+      "bytes": 696,
+      "sha256": "20dbfd3cd79830db2699d8aa253df4abf45d9c5f4d7cbae40a4f098f73d621fd"
+    }
+  ]
+}

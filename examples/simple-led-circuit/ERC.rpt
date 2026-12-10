@@ -1,0 +1,32 @@
+ERC report (Mon Dec  7 11:21:14 2026, Encoding UTF8)
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(126.1900 mm, 85.0000 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(133.8100 mm, 85.0000 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(126.1900 mm, 85.0000 mm): Symbol D1 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(64.9200 mm, 85.0000 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(64.9200 mm, 87.5400 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(64.9200 mm, 85.0000 mm): Symbol J1 Pin 1 [Pin_1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(100.0000 mm, 81.1900 mm): Symbol R1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(100.0000 mm, 81.1900 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off grid
+    ; Severity: warning
+    @(100.0000 mm, 88.8100 mm): Horizontal Wire, length 5.0800 mm
+
+ ** ERC messages: 9  Errors 0  Warnings 9

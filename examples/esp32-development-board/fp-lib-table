@@ -1,0 +1,7 @@
+(fp_lib_table
+  (lib
+    (name "Demo")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Demo.pretty")
+    (options "")
+    (descr "")))

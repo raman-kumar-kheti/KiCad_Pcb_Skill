@@ -1,0 +1,10 @@
+reference,value,footprint
+C1,1u EN delay,Capacitor_SMD:C_0805_2012Metric
+C2,100n decoupling,Capacitor_SMD:C_0805_2012Metric
+C3,10u bulk,Capacitor_SMD:C_0805_2012Metric
+J1,3V3 UART PROGRAMMER,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J2,BOOT jumper,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J3,RESET jumper,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R1,10k EN pullup,Resistor_SMD:R_0805_2012Metric
+R2,10k BOOT pullup,Resistor_SMD:R_0805_2012Metric
+U1,ESP32-WROOM-32E,Demo:ESP32-WROOM-32E_NoThermalVias
