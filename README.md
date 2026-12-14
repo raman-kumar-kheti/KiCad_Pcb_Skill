@@ -79,3 +79,13 @@ GUI import. Commands to reproduce that stage are in [routing.md](references/rout
 Tests distinguish actual KiCad integration from pure Python checks and optional
 dependencies. Desktop control is never silently exercised by the standard test
 runner.
+
+## Contributing
+
+Contributions, KiCad version compatibility fixes, new examples, and bug reports are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions, test commands, and pull request guidelines.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Example KiCad library assets retain their original upstream licenses where noted (for example, [KICAD-LIBRARY-LICENSE.txt](examples/esp32-development-board/KICAD-LIBRARY-LICENSE.txt) under CC-BY-SA-4.0 with exception).

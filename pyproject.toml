@@ -6,8 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "kicad-engineering-skill"
 version = "0.1.0"
 description = "Local, version-aware KiCad engineering tools for existing AI agents"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Raman Kumar Kheti" }]
 requires-python = ">=3.10"
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/raman-kumar-kheti/KiCad_Pcb_Skill"
+Issues = "https://github.com/raman-kumar-kheti/KiCad_Pcb_Skill/issues"
 
 [project.optional-dependencies]
 ipc = ["kicad-python==0.3.0"]
