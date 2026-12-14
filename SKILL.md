@@ -1,7 +1,7 @@
 ---
 name: kicad-engineering
-license: MIT
 description: Universal KiCad electronics and PCB engineering skill to create, inspect, edit, route, validate, refresh live in KiCad, and export/inspect manufacturing files for any user-specified circuit or board. Use for schematic capture, custom symbols/footprints, SMD/THT layout, DC/AC safety design, simulation, Gerbers, and GerbView inspection.
+license: MIT
 compatibility: Linux with Python 3.10+ and local KiCad. CLI and pcbnew work headlessly; live operations need a reachable editor. Optional kicad-python, X11/XWayland, AT-SPI, ngspice, and Freerouting. No MCP or model API required.
 ---
 
