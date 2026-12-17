@@ -2,6 +2,9 @@
 
 Use `kicadctl --project /project export <format> <document> --output <path>`.
 
+## Confirmation before generating Gerbers
+Unless the user explicitly requested manufacturing outputs upfront, **do not generate Gerber, drill, or manufacturing bundles automatically** when a PCB finishes. After layout, parity, and DRC/ERC verification are complete, politely ask the user for confirmation (e.g., *"The PCB design and checks are complete. Would you like me to generate the Gerber and manufacturing files?"*), and execute the export and `gerbview` inspection commands below only after the user confirms.
+
 ## 1. Generating manufacturing files
 - **Gerbers**: `export gerbers board.kicad_pcb --output manufacturing/gerbers --layers F.Cu,B.Cu,F.Mask,B.Mask,F.SilkS,B.SilkS,F.Paste,B.Paste,Edge.Cuts`
 - **Drill files**: `export drill board.kicad_pcb --output manufacturing/drill` (Excellon `.drl`)

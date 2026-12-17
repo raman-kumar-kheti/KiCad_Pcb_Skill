@@ -114,6 +114,25 @@ class PCB:
         if angle:t.SetTextAngleDegrees(angle)
         self.board.Add(t);return t.m_Uuid.AsString()
 
+    def label_footprint_pins(self,reference: str,labels: dict[str,str] | None=None,
+                             offset: list[float] | None=None,layer: str='F.SilkS',
+                             size: float=0.85,thickness: float=0.15) -> list[str]:
+        """Add silkscreen pin labels near a footprint's pads (from explicit map or assigned net names)."""
+        fp=self.footprint(reference)
+        dx,dy=offset if offset is not None else [2.5,0.0]
+        ids=[];seen=set()
+        for pad in fp.Pads():
+            num=pad.GetNumber()
+            if not num or num in seen:continue
+            txt=(labels.get(num) if labels is not None else None) or pad.GetNetname()
+            if not txt:continue
+            txt=txt.lstrip('/')
+            seen.add(num)
+            pos=pad.GetPosition()
+            x,y=self.p.ToMM(pos.x)+float(dx),self.p.ToMM(pos.y)+float(dy)
+            ids.append(self.text(txt,[x,y],layer=layer,size=size,thickness=thickness))
+        return ids
+
     def polygon(self,points: list[list[float]],layer: str='F.SilkS',width: float=0.1,filled: bool=True) -> str:
         if len(points)<3:raise EngineeringError('Polygon requires at least 3 points')
         sh=self.p.PCB_SHAPE(self.board);sh.SetShape(self.p.SHAPE_T_POLY)
@@ -166,7 +185,7 @@ class PCB:
         self.board.BuildConnectivity()
         def xy(p):return [self.p.ToMM(p.x),self.p.ToMM(p.y)]
         tracks=[{'uuid':t.m_Uuid.AsString(),'net':t.GetNetname(),'layer':self.board.GetLayerName(t.GetLayer()),'start':xy(t.GetStart()),'end':xy(t.GetEnd()),'width':self.p.ToMM(t.GetWidth()),'length':self.p.ToMM(t.GetLength()) if not isinstance(t,self.p.PCB_VIA) else 0,'via':isinstance(t,self.p.PCB_VIA)} for t in self.board.GetTracks()]
-        return {'path':str(self.path),'footprints':[{'uuid':f.m_Uuid.AsString(),'reference':f.GetReference(),'value':f.GetValue(),'at':xy(f.GetPosition()),'angle':f.GetOrientationDegrees(),'locked':f.IsLocked(),'pads':[{'number':p.GetNumber(),'net':p.GetNetname(),'at':xy(p.GetPosition())} for p in f.Pads()]} for f in self.board.GetFootprints()],
+        return {'path':str(self.path),'footprints':[{'uuid':f.m_Uuid.AsString(),'reference':f.GetReference(),'value':f.GetValue(),'footprint':f.GetFPIDAsString(),'at':xy(f.GetPosition()),'angle':f.GetOrientationDegrees(),'locked':f.IsLocked(),'pads':[{'number':p.GetNumber(),'net':p.GetNetname(),'at':xy(p.GetPosition())} for p in f.Pads()]} for f in self.board.GetFootprints()],
                 'tracks':tracks,'zones':len(list(self.board.Zones())),'copper_layers':self.board.GetCopperLayerCount(),
                 'unconnected_count':self.board.GetConnectivity().GetUnconnectedCount(False),
                 'net_track_lengths_mm':{n:sum(t['length'] for t in tracks if t['net']==n) for n in {t['net'] for t in tracks}}}
@@ -184,7 +203,7 @@ class PCB:
 
     def apply(self,operations: list[dict],allow_remove: bool=False) -> list:
         results=[]
-        allowed={'add_footprint','move','track','via','outline','zone','fill','text','polygon','logo_from_image','configure','remove'}
+        allowed={'add_footprint','move','track','via','outline','zone','fill','text','label_footprint_pins','polygon','logo_from_image','configure','remove'}
         for op in operations:
             args=dict(op);name=args.pop('op')
             if name not in allowed:raise EngineeringError(f'Unknown PCB operation: {name}')

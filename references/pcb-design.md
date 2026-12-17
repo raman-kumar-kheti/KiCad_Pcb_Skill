@@ -22,8 +22,9 @@ Design rules, component placement, copper geometry, and verification apply gener
 ## 3. Mounting holes, fiducials, text, and logos
 - **Mounting holes**: Use `MountingHole` footprints sized to hardware (`M2 = 2.2 mm`, `M2.5 = 2.7 mm`, `M3 = 3.2 mm` drill). Keep copper, vias, and components outside the **screw head / standoff diameter** (e.g. `6–7 mm` keepout around an `M3` hole), and choose `NPTH` (isolated) vs `MountingHole_Pad` (chassis/GND-connected) deliberately.
 - **Fiducials**: For SMD PCBA, place 3 asymmetrical global fiducials (`1.0 mm` bare copper pad, `2.0 mm` solder mask opening) near board corners, `>= 5 mm` from edges.
-- **Board name, version & pin labels (`PCB.text`)**:
-  - Add board title, revision, date, and clear pinout/polarity labels on `F.SilkS` / `B.SilkS`.
+- **Board name, component, footprint & pin labels (`PCB.text` / `PCB.label_footprint_pins`)**:
+  - Add board title, revision, date, and clear **component, footprint, and pinout labels** on `F.SilkS` / `B.SilkS` so anyone reading the physical board or inspecting the layout knows the exact function of every part and pin without guessing.
+  - Label **every connector, pin header, terminal block, jumper, and test point** pin-by-pin (e.g. `VIN`, `GND`, `+3V3`, `TX`, `RX`, `SDA`, `SCL`, `ADC1`) and mark **Pin 1 / polarity (`+`, `-`, `A`, `K`, chamfer/dot)** visibly outside every IC, diode, LED, and polarized capacitor body.
   - Keep silkscreen text height `>= 0.8–1.0 mm`, thickness `>= 0.15 mm`, and strictly clear of exposed pads, solder mask openings, vias, and `Edge.Cuts`.
 - **Adding logos (`PCB.logo_from_image` / `PCB.polygon` / `bitmap2component`)**:
   - Convert user-supplied monochrome/PNG logos with `PCB.logo_from_image(path, at, width_mm, layer='F.SilkS')` or KiCad's `bitmap2component` into a footprint/polygon on `F.SilkS`, `B.SilkS`, or bare copper/mask. Keep logos outside pad/courtyard zones.
@@ -48,4 +49,5 @@ Design rules, component placement, copper geometry, and verification apply gener
 3. Route critical nets first (power loops, clocks, differential pairs, sensitive analog), then general I/O; use `45°` bends and clean via transitions.
 4. Add `GND` copper pours (`PCB.zone` + `PCB.fill()`), verify no isolated copper islands remain, and stitch layers with GND vias.
 5. Verify **zero courtyard overlaps**, **zero netlist mismatches (`validate parity`)**, **zero unconnected pads**, and **zero DRC errors (`validate drc`)**.
-6. Generate Gerbers & drills and visually inspect both the PCB (`refresh` / `svg`) and Gerber layers (`gerbview`).
+6. Present a clear **component, footprint, and pin-mapping summary** in standard electrical terminology (`Reference`, `Value`, `Footprint`, and `Pin # -> Net / Signal Function`) so the final PCB outcome is unambiguous.
+7. Politely ask the user for confirmation before generating Gerber/manufacturing files (unless already requested); once confirmed, generate Gerbers & drills and visually inspect both the PCB (`refresh` / `svg`) and Gerber layers (`gerbview`).

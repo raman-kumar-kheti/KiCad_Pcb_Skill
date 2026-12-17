@@ -24,10 +24,11 @@ assert report['passed'], report
 `Schematic`: place, find, pins, property, transform, duplicate, wire, marker,
 add_sheet, rename_sheet, bus_entry, graphic, page, delete, inspect, save.
 `PCB`: add_footprint, footprint, move, net, track, via, outline, zone, fill, text
-(supports `angle`, `bold`, `thickness`), polygon, logo_from_image, configure,
-remove, inspect, save, apply. `PCB.board` and `PCB.p` expose the real installed
-native objects for advanced operations; inspect `dir`, `help`, and method
-signatures first. Keep `save()` guards for offline writes.
+(supports `angle`, `bold`, `thickness`), label_footprint_pins, polygon,
+logo_from_image, configure, remove, inspect (includes `footprint` FPID and
+per-pad `number`/`net`/`at`), save, apply. `PCB.board` and `PCB.p` expose the
+real installed native objects for advanced operations; inspect `dir`, `help`,
+and method signatures first. Keep `save()` guards for offline writes.
 
 `routing.route_between` requires matching assigned pad nets. `synchronize_new_board`
 imports an actual KiCad XML netlist into an empty board using explicit placements.

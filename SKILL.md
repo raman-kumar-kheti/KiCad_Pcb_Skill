@@ -29,10 +29,22 @@ directly. Always provide `--project /absolute/project/root`; distances are
    screenshots, and **open the images with the host agent's image tool** when
    visual checking matters. Capture files alone do not constitute visual inspection.
 6. Run ERC, DRC, netlist/PCB parity, and relevant dimensional checks. Correct the
-   actual cause, rerun checks, then save and export with a manifest. Never change
-   rules, connect arbitrary pins, or exclude findings merely to obtain a pass.
-7. Report verified results, artifacts, remaining violations, backend used, and
-   limitations. Examples are demonstrations, not production-certified designs.
+   actual cause and rerun checks until verified. Never change rules, connect
+   arbitrary pins, or exclude findings merely to obtain a pass.
+7. Ensure every footprint on the board has clear silkscreen identification
+   (reference designator, Pin-1 / polarity markers, and per-pin labels on
+   connectors, headers, and key interfaces without overlapping pads or edges).
+8. Save the project, refresh KiCad, and present a clear electrical outcome
+   summary listing each component (`Reference`, `Value`, `Footprint`) and its
+   pin-to-net/function mapping, verified results, backend used, and any
+   remaining issues.
+9. **Ask before generating Gerbers**: Unless the user already asked for
+   manufacturing outputs, do **not** generate Gerbers/manufacturing bundles
+   automatically. Once the PCB is complete and verified, politely ask the user
+   if they would like Gerber/drill/manufacturing files generated, and run
+   `export gerbers` / `export manufacturing` (plus `gerbview` inspection)
+   only after they confirm. Examples are demonstrations, not
+   production-certified designs.
 
 ## Protect existing work
 

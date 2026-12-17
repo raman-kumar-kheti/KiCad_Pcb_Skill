@@ -87,10 +87,15 @@ class RefreshAndAssetsTests(unittest.TestCase):
                     im.putpixel((x, y), 0)
             im.save(img)
             b = PCB(root / 'demo.kicad_pcb')
+            b.add_footprint('Resistor_SMD:R_0805_2012Metric', 'R1', [30, 30], value='1k', nets={'1': 'VCC', '2': 'GND'})
+            pin_lbls = b.label_footprint_pins('R1', labels={'1': 'VCC', '2': 'GND'}, offset=[0.0, -2.0], size=0.8)
+            self.assertEqual(len(pin_lbls), 2)
             b.text('BOARD_NAME v1.0', [50, 40], layer='F.SilkS', size=1.2, angle=90, bold=True)
             b.polygon([[10, 10], [15, 10], [15, 15], [10, 15]], layer='F.SilkS', filled=True)
             ids = b.logo_from_image(img, [60, 60], width_mm=4.0, layer='F.SilkS')
             self.assertTrue(len(ids) > 0)
+            info = b.inspect()
+            self.assertEqual(info['footprints'][0]['footprint'], 'Resistor_SMD:R_0805_2012Metric')
             b.save()
 
     def test_internal_agent_state_uses_scratch_not_project_dir(self):
